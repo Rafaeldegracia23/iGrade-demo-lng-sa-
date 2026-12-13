@@ -1,0 +1,27 @@
+iGrade Vite + Express baseline
+==============================
+
+This is a new, separate project folder. The original uploaded HTML remains unchanged.
+
+The portal's original UI logic has been extracted to public/app.js.
+The original embedded styles have been extracted to src/style.css.
+src/main.ts is the Vite TypeScript entry point.
+server/index.ts is an Express API starter, not yet connected to portal data.
+
+Run locally:
+  npm install
+  npm run dev
+
+Docker:
+  docker compose up --build -d
+  Open http://localhost:8080
+
+Vercel:
+  Frontend only. See README.md.
+
+IMPORTANT:
+- Existing portal records remain browser localStorage demo data.
+- Demo login is not production authentication.
+- Express API is not yet integrated with the portal.
+- No MySQL/Prisma persistence or ML prediction service is included.
+- Test all functions and deployment steps before submitting.
